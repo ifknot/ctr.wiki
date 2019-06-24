@@ -115,7 +115,7 @@ add_executable(ctr
 Using CMAKE inside project directory containing CMakeLists.txt
 ```
 mkdir build
-cd build
+cd buildhttps://github.com/ifknot/ctr/wiki/RPi-Zero(w)-C--17-set-up-to-use-CMAKE-files-and-GCC-9
 cmake ..
 make
 ```
