@@ -1,7 +1,7 @@
 
 # CTR Mode AES Block Chain Cipher
 ![rptx logo](https://cldup.com/W9fXBWKrXq.png)
-### C++17 set up RPi Zero(w) to use CMAKE files and GCC 9
+### C++17 set up RPi Zero(w) to use GCC 9 and CMAKE files
 #### 1. Setup GCC 9
 Download a binary of GCC 9
 ```
